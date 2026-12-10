@@ -3,6 +3,17 @@ import { FaGithub, FaArrowUp, FaServer } from 'react-icons/fa'
 import useReveal from '../../hooks/useReveal.js'
 import './Projects.css'
 
+function FoodieHubPreview() {
+  return (
+    <img 
+     src="/images/foodiehub.png" 
+     alt="FoodieHub food ordering application screenshot"
+     className="project-row__img"
+     loading="lazy" 
+    />
+  )
+}
+
 function NotesPreview() {
   return (
     <img
@@ -59,6 +70,17 @@ function PortfolioPreview() {
 }
 
 const PROJECTS = [
+  {
+    title: 'FoodieHub',
+    label: 'Full Stack',
+    description:
+      'A full stack food ordering application with secure user authentication, food browsing, category filtering, favourites, cart management, checkout and an admin dashboard for managing food items and orders.',
+    tech: ['React', 'Django REST', 'MySQL', 'JWT'],
+    preview: <FoodieHubPreview />,
+    live: 'https://vasu-foodiehub.netlify.app/',
+    github: 'https://github.com/rvasu297-creator/foodfrontend',
+    
+  },
   {
     title: 'Notes App',
     label: 'Full Stack',
