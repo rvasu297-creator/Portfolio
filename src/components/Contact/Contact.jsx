@@ -6,6 +6,7 @@ import {
   FaGithub,
   FaLinkedin,
   FaPaperPlane,
+  FaWhatsapp,
 } from 'react-icons/fa'
 import useReveal from '../../hooks/useReveal.js'
 import './Contact.css'
@@ -14,6 +15,7 @@ const SOCIALS = [
   { icon: <FaGithub />, label: 'GitHub', href: 'https://github.com/' },
   { icon: <FaLinkedin />, label: 'LinkedIn', href: 'https://linkedin.com/' },
   { icon: <FaEnvelope />, label: 'Email', href: 'mailto:rvasu297@gmail.com' },
+    { icon: <FaWhatsapp />, label: 'WhatsApp', href: 'https://wa.me/917695987854' },
 ]
 
 function Contact() {

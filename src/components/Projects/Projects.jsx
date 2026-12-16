@@ -58,16 +58,7 @@ function CakePreview() {
   )
 }
 
-function PortfolioPreview() {
-  return (
-    <img
-      src="/images/portfolio.png"
-      alt="Portfolio project screenshot"
-      className="project-row__img"
-      loading="lazy"
-    />
-  )
-}
+
 
 const PROJECTS = [
   {
@@ -95,7 +86,7 @@ const PROJECTS = [
     title: 'Instagram clone',
     description:
       'An Instagram-inspired React experience exploring reusable components across feeds, stories, reels, search and messaging.',
-    tech: ['React', 'React Router', 'Components'],
+    tech: ['React', 'firebase', 'css'],
     preview: <InstaPreview />,
     live: 'https://instagram-rho-azure.vercel.app/',
     github: 'https://github.com/rvasu297-creator/Instagram',
@@ -109,15 +100,7 @@ const PROJECTS = [
     live: 'https://vasucakeshop.netlify.app/',
     github: 'https://github.com/rvasu297-creator/cake_shop',
   },
-  {
-    title: 'Portfolio',
-    description:
-      'My own portfolio site — a responsive single-page build with scroll reveal animations, section-based navigation and a custom design system.',
-    tech: ['React', 'CSS', 'Vite', 'React Icons'],
-    preview: <PortfolioPreview />,
-    live: 'https://vasuuportfolio.netlify.app/',
-    github: 'https://github.com/rvasu297-creator/Portfolio',
-  },
+ 
   {
     title: 'To-Do List',
     description:
