@@ -25,10 +25,7 @@ function Home() {
           </h1>
 
           <p className="home__intro">
-            I'm a Full Stack Developer based in Coimbatore, India.
-            I build clean, responsive web applications and I'm always
-            excited to take on new opportunities and collaborate on
-            interesting projects.
+            I'm a motivated Full Stack Developer with knowledge of frontend and backend development. I enjoy creating simple and responsive web applications and am looking forward to starting my career, improving my skills, and contributing to a professional team.
           </p>
 
           <div className="home__actions">
