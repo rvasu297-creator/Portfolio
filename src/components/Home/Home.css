@@ -6,6 +6,9 @@
   display: flex;
   align-items: center;
   padding: calc(var(--nav-height) + 32px) 0 56px;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
 }
 
 .home__inner {
@@ -17,12 +20,14 @@
   grid-template-columns: 1fr 1fr;
   gap: 64px;
   align-items: center;
+  box-sizing: border-box;
 }
 
 .home__left {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
+  min-width: 0;
 }
 
 .home__photo-wrap {
@@ -70,6 +75,7 @@
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
+  width: 100%;
 }
 
 .home__eyebrow {
@@ -89,7 +95,7 @@
   font-style: normal;
   line-height: 1.08;
   letter-spacing: 0.01em;
-  text-transform: uppercase;
+  text-transform: none;
   font-size: clamp(2rem, 4.6vw, 3.4rem);
   display: flex;
   flex-direction: column;
@@ -117,9 +123,10 @@
   font-size: 1.02rem;
   line-height: 1.8;
   color: #3d4a5e;
-  max-width: none;
+  width: 100%;
   margin: 18px 0 24px;
   text-align: left;
+  overflow-wrap: break-word;
 }
 
 .home__actions {
@@ -168,7 +175,6 @@
   transform: translateY(-3px);
 }
 
-/* Laptop */
 @media (max-width: 1100px) {
   .home__inner {
     gap: 38px;
@@ -193,7 +199,6 @@
   }
 }
 
-/* Tablet */
 @media (max-width: 860px) {
   .home {
     padding-top: calc(var(--nav-height) + 28px);
@@ -202,7 +207,7 @@
   .home__inner {
     grid-template-columns: 1fr;
     gap: 35px;
-    text-align: center;
+    padding: 0 28px;
   }
 
   .home__left {
@@ -219,6 +224,7 @@
   .home__right {
     order: 2;
     align-items: center;
+    width: 100%;
   }
 
   .home__eyebrow {
@@ -246,7 +252,7 @@
   }
 
   .home__intro {
-    text-align: justify;
+    text-align: left;
     max-width: 560px;
   }
 
@@ -259,15 +265,21 @@
   }
 }
 
-/* Mobile */
 @media (max-width: 480px) {
   .home {
     padding: calc(var(--nav-height) + 20px) 0 50px;
   }
 
   .home__inner {
-    padding: 0 18px;
+    width: 100%;
+    padding: 0 24px;
     gap: 28px;
+    box-sizing: border-box;
+  }
+
+  .home__right {
+    width: 100%;
+    min-width: 0;
   }
 
   .home__eyebrow {
@@ -276,6 +288,7 @@
   }
 
   .home__title {
+    width: 100%;
     font-size: clamp(1.6rem, 7vw, 2.6rem);
   }
 
@@ -298,9 +311,12 @@
   }
 
   .home__intro {
+    width: 100%;
+    max-width: 100%;
     font-size: 0.92rem;
     line-height: 1.75;
     text-align: left;
+    margin: 18px 0 24px;
   }
 
   .home__actions {
@@ -313,15 +329,15 @@
   .home__cta {
     width: 100%;
     max-width: 260px;
+    box-sizing: border-box;
     padding: 12px 18px;
     font-size: 0.8rem;
   }
 }
 
-/* Small mobile */
 @media (max-width: 360px) {
   .home__inner {
-    padding: 0 14px;
+    padding: 0 20px;
   }
 
   .home__title-line--top .home__title-fresher,

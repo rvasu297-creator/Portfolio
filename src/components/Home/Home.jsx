@@ -16,16 +16,19 @@ function Home() {
 
           <h1 className="home__title">
             <span className="home__title-line home__title-line--top">
-              <span className="home__title-fresher">FRESHER</span>{' '}
-              <span className="home__title-full">FULL</span>{' '}
-              <span className="home__title-stack">STACK</span>
+              <span className="home__title-fresher">Fresher</span>
+              <span className="home__title-full">Full</span>
+              <span className="home__title-stack">Stack</span>
             </span>
 
-            <span className="home__title-dev">DEVELOPER</span>
+            <span className="home__title-dev">Developer</span>
           </h1>
 
           <p className="home__intro">
-            I'm a motivated Full Stack Developer with knowledge of frontend and backend development. I enjoy creating simple and responsive web applications and am looking forward to starting my career, improving my skills, and contributing to a professional team.
+            I'm a motivated Full Stack Developer with knowledge of frontend
+            and backend development. I enjoy creating simple and responsive
+            web applications and am looking forward to starting my career,
+            improving my skills, and contributing to a professional team.
           </p>
 
           <div className="home__actions">
@@ -33,10 +36,7 @@ function Home() {
               Hire Me
             </a>
 
-            <a
-              href="#projects"
-              className="home__cta home__cta--outline"
-            >
+            <a href="#projects" className="home__cta home__cta--outline">
               View My Projects
             </a>
           </div>
